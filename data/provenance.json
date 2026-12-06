@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "source": {
+    "publisher": "Consumer Financial Protection Bureau",
+    "archive_page": "https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/",
+    "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_6_April_2024_through_July_2024.zip",
+    "archive_sha256": "c8a6fb0d98287958e2c19b47e1a4211c4e43225d27123a3ca08d730a2b4ae0a5",
+    "archive_bytes": 77142558,
+    "csv_member": "CCDB_Export_6_April_2024_through_July_2024.csv",
+    "archive_rows": 839903,
+    "nonempty_narrative_rows": 276332,
+    "date_window": [
+      "2024-04-01",
+      "2024-07-31"
+    ],
+    "access_basis_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+    "access_basis": "The CFPB states that published complaint data is freely available to use, analyze and build on. The official FOIA archive supplies previously published narratives.",
+    "narrative_publication_context_url": "https://www.consumerfinance.gov/about-us/newsroom/the-cfpb-to-cease-discretionary-publication-of-complaint-narratives-and-visualizations/"
+  },
+  "labels": {
+    "mapping": {
+      "Checking or savings account": "checking_savings",
+      "Credit card": "credit_card",
+      "Mortgage": "mortgage",
+      "Debt collection": "debt_collection",
+      "Student loan": "student_loan"
+    },
+    "meaning": "The consumer-selected CFPB product category, used as a routing reference label; not independently verified ground truth, urgency, legal merit, or eligibility."
+  },
+  "selection": {
+    "seed_string": "20261206",
+    "ordering": "Ascending SHA256(seed + '|' + complaint_id) within split and product; split order train, validation, test; product order is mapping insertion order.",
+    "windows_and_per_class_quotas": {
+      "train": {
+        "start": "2024-04-01",
+        "end": "2024-05-31",
+        "per_class": 250
+      },
+      "validation": {
+        "start": "2024-06-01",
+        "end": "2024-06-30",
+        "per_class": 75
+      },
+      "test": {
+        "start": "2024-07-01",
+        "end": "2024-07-31",
+        "per_class": 75
+      }
+    },
+    "minimum_whitespace_words": 20,
+    "eligible_rows_before_dedup": 50754,
+    "selected_rows": 2000,
+    "selected_counts": {
+      "train": 1250,
+      "validation": 375,
+      "test": 375
+    },
+    "scope": "Balanced five-category, temporally separated benchmark; excludes other products and does not reproduce natural complaint frequencies."
+  },
+  "deduplication": {
+    "exact_normalization": "Unicode NFKC, casefold, collapse whitespace.",
+    "exact": {
+      "groups": 39957,
+      "same_product_duplicate_rows_removed": 8660,
+      "conflicting_product_groups_removed": 23,
+      "conflicting_product_rows_removed": 2160,
+      "rows_retained": 39934
+    },
+    "template_normalization": "Exact normalization, replace whole-word runs of >=2 x characters with redactedtoken, digits with numbertoken, then retain lowercase ASCII letter tokens and join with spaces.",
+    "template": {
+      "groups": 39835,
+      "same_product_duplicate_rows_removed": 98,
+      "conflicting_product_groups_removed": 1,
+      "conflicting_product_rows_removed": 2,
+      "rows_retained": 39834
+    },
+    "group_policy": "Exclude entire groups with conflicting product labels; otherwise retain the earliest date_received then smallest numeric complaint_id before sampling.",
+    "near_duplicate_method": "Exact Jaccard overlap of sets of 5-word shingles from template-normalized text; greedy rejection against all previously selected cases, followed by a direct audit of every selected cross-split pair.",
+    "near_duplicate_threshold": 0.85,
+    "near_duplicate_candidates_rejected": 13,
+    "cross_split_near_duplicate_candidates_rejected": 1,
+    "selection_pair_comparisons": 15030,
+    "selected_cross_split_pairs_audited": 1078125,
+    "selected_cross_split_pairs_at_or_above_threshold": 0,
+    "limits": "These exact and lexical template checks do not rule out paraphrases, shared short boilerplate, related complaints, or model-pretraining contamination."
+  },
+  "publication": {
+    "public_manifest_fields": [
+      "complaint_id",
+      "date_received",
+      "product",
+      "label",
+      "split",
+      "word_count",
+      "text_sha256",
+      "normalized_text_sha256",
+      "template_text_sha256"
+    ],
+    "public_narratives_included": false,
+    "local_narrative_path": ".cache/complaints.jsonl",
+    "local_narrative_file_sha256": "fcfa1ccef17f0d46e31f8c5be632e7efa82f971547501342eca3736d07f72198",
+    "manifest_sha256": "e6922d3a9f1c3ae5cf543118b609f04874ccf56a897b5d9b47f518e12fbab645",
+    "note": "Only public complaint IDs, dates, category labels, length counts and content fingerprints are published. Narrative text is used locally as model input but is not redistributed in project artifacts. Company and geographic metadata columns are not separately used as model features; the narrative itself may contain company references or other residual details."
+  }
+}

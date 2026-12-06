@@ -1,0 +1,137 @@
+[
+  {
+    "split": "train",
+    "product": "Checking or savings account",
+    "label": "checking_savings",
+    "initial_eligible": 4848,
+    "after_exact_and_template_dedup": 4843,
+    "candidates_examined_for_selection": 250,
+    "selected": 250
+  },
+  {
+    "split": "train",
+    "product": "Credit card",
+    "label": "credit_card",
+    "initial_eligible": 7175,
+    "after_exact_and_template_dedup": 5483,
+    "candidates_examined_for_selection": 252,
+    "selected": 250
+  },
+  {
+    "split": "train",
+    "product": "Mortgage",
+    "label": "mortgage",
+    "initial_eligible": 1966,
+    "after_exact_and_template_dedup": 1963,
+    "candidates_examined_for_selection": 251,
+    "selected": 250
+  },
+  {
+    "split": "train",
+    "product": "Debt collection",
+    "label": "debt_collection",
+    "initial_eligible": 12302,
+    "after_exact_and_template_dedup": 7122,
+    "candidates_examined_for_selection": 254,
+    "selected": 250
+  },
+  {
+    "split": "train",
+    "product": "Student loan",
+    "label": "student_loan",
+    "initial_eligible": 1338,
+    "after_exact_and_template_dedup": 1333,
+    "candidates_examined_for_selection": 253,
+    "selected": 250
+  },
+  {
+    "split": "validation",
+    "product": "Checking or savings account",
+    "label": "checking_savings",
+    "initial_eligible": 2179,
+    "after_exact_and_template_dedup": 2179,
+    "candidates_examined_for_selection": 75,
+    "selected": 75
+  },
+  {
+    "split": "validation",
+    "product": "Credit card",
+    "label": "credit_card",
+    "initial_eligible": 2408,
+    "after_exact_and_template_dedup": 2324,
+    "candidates_examined_for_selection": 75,
+    "selected": 75
+  },
+  {
+    "split": "validation",
+    "product": "Mortgage",
+    "label": "mortgage",
+    "initial_eligible": 878,
+    "after_exact_and_template_dedup": 877,
+    "candidates_examined_for_selection": 75,
+    "selected": 75
+  },
+  {
+    "split": "validation",
+    "product": "Debt collection",
+    "label": "debt_collection",
+    "initial_eligible": 5392,
+    "after_exact_and_template_dedup": 3177,
+    "candidates_examined_for_selection": 77,
+    "selected": 75
+  },
+  {
+    "split": "validation",
+    "product": "Student loan",
+    "label": "student_loan",
+    "initial_eligible": 574,
+    "after_exact_and_template_dedup": 573,
+    "candidates_examined_for_selection": 75,
+    "selected": 75
+  },
+  {
+    "split": "test",
+    "product": "Checking or savings account",
+    "label": "checking_savings",
+    "initial_eligible": 2401,
+    "after_exact_and_template_dedup": 2394,
+    "candidates_examined_for_selection": 75,
+    "selected": 75
+  },
+  {
+    "split": "test",
+    "product": "Credit card",
+    "label": "credit_card",
+    "initial_eligible": 2497,
+    "after_exact_and_template_dedup": 2467,
+    "candidates_examined_for_selection": 75,
+    "selected": 75
+  },
+  {
+    "split": "test",
+    "product": "Mortgage",
+    "label": "mortgage",
+    "initial_eligible": 1020,
+    "after_exact_and_template_dedup": 1019,
+    "candidates_examined_for_selection": 75,
+    "selected": 75
+  },
+  {
+    "split": "test",
+    "product": "Debt collection",
+    "label": "debt_collection",
+    "initial_eligible": 5241,
+    "after_exact_and_template_dedup": 3545,
+    "candidates_examined_for_selection": 76,
+    "selected": 75
+  },
+  {
+    "split": "test",
+    "product": "Student loan",
+    "label": "student_loan",
+    "initial_eligible": 535,
+    "after_exact_and_template_dedup": 535,
+    "candidates_examined_for_selection": 75,
+    "selected": 75
+  }
+]
