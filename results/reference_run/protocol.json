@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "methods": [
+    "tfidf_logistic",
+    "embedding_logistic",
+    "flan_zero_shot"
+  ],
+  "labels": [
+    "checking_savings",
+    "credit_card",
+    "mortgage",
+    "debt_collection",
+    "student_loan"
+  ],
+  "common_max_words": 200,
+  "embedding_max_tokens": 256,
+  "generation_max_tokens": 512,
+  "embedding_batch_size": 16,
+  "generation_batch_size": 8,
+  "torch_threads": 2,
+  "test_timing_repeats": 3,
+  "target_validation_error": 0.1,
+  "minimum_validation_accepted": 50,
+  "threshold_grid": "0.00 to 1.00 inclusive, step 0.01",
+  "selection_rule": "Highest validation macro F1; ties: lower validation processing seconds, then method name.",
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 20000,
+    "sublinear_tf": true
+  },
+  "logistic": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 42
+  },
+  "common_prefix_rule": "Longest prefix of at most 200 whitespace words fitting both the 256-token embedding input and 512-token generative prompt; identical complaint prefix for all methods.",
+  "prefix_duplicate_rule": "Conflicting-label identical prefixes: exclude entire group. Other identical prefixes: keep earliest date, then smallest complaint ID; no refill.",
+  "test_policy": "Evaluate all three prespecified methods; do not change models, prompts, or thresholds from test outcomes."
+}

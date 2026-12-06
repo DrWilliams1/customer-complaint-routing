@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "source_cases": 2000,
+  "retained_cases": 2000,
+  "validation_cases": 375,
+  "test_cases": 375,
+  "methods": 3,
+  "validation_predictions": 1125,
+  "test_reference_predictions": 1125,
+  "all_test_repeat_predictions": 3375,
+  "selected_method": "tfidf_logistic",
+  "source_hashes_verified": 8,
+  "repeat_label_differences": 0,
+  "repeat_routing_differences": 0,
+  "invalid_outputs_automatically_routed": 0,
+  "public_prediction_and_input_fields_checked": true,
+  "scope": "Independent counts, F1, Wilson intervals, threshold search, frozen selection, all repeated predictions, field allowlists and recorded fingerprints. Does not re-download narratives, re-tokenize inputs, execute models, verify complaint allegations, or establish calibrated probabilities."
+}

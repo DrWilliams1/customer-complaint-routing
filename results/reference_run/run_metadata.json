@@ -1,0 +1,94 @@
+{
+  "started_utc": "2026-12-06T18:51:18.986287+00:00",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "torch_threads": 2,
+    "torch_interop_threads": 1,
+    "versions": {
+      "torch": "2.6.0+cpu",
+      "transformers": "4.57.6",
+      "huggingface-hub": "0.36.2",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.8.0",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3"
+    },
+    "device": "cpu",
+    "dtype": "float32",
+    "attention": "eager",
+    "shared_host": true,
+    "timer": "time.perf_counter",
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "version": "0.3.30"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 2,
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "version": "0.3.30"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 2,
+        "version": null
+      }
+    ],
+    "timing_scope": "In-memory input string through vectorization/tokenization, inference and parsing. Excludes model loading, common-prefix preparation, network, disk, and service overhead. Batch elapsed/n is amortized processing time, not request latency."
+  },
+  "protocol_sha256": "1196e3045f33833ffe9914e9881707b1647ff798096dc35f8f79f2b8258f01ce",
+  "input_manifest_sha256": "94ff8b3838e496f993199f3dcda8fcd37348b09b6f634b69d9c4fbee0c03ec2d",
+  "local_sample_sha256": "fcfa1ccef17f0d46e31f8c5be632e7efa82f971547501342eca3736d07f72198",
+  "source_hashes": {
+    "experiment.py": "950c037b39425f64812c478053b8faa34aca40636dda79ee017cc8270b9fa6cc",
+    "generation.py": "78ab3f55795d09005dcdcdcd6678bbf2c766252fa4aaee13062448a9d09c6db5",
+    "metrics.py": "ee4c6aa27c6e1fc22e95097e750562e08ef55d274ccb42c13fe00de7fcf640f2",
+    "prepare_data.py": "eba4c0b70160283656551400c18d2853cd8250176a944bfab03b834fb85a26ac",
+    "embedding_model_manifest.json": "0caa7c0a07c25fb7c936bc321338425ab02d0f8a95d6554bb93ca4e9b406cfc9",
+    "generation_model_manifest.json": "aed5c32bfa8d055d265430062b3eeb05d6b900538217d6a3bcd931f3954367ae",
+    "data/case_manifest.csv": "e6922d3a9f1c3ae5cf543118b609f04874ccf56a897b5d9b47f518e12fbab645",
+    "data/provenance.json": "9565f1ca43f5c755ca5b37895ec42763439b41e28076052f95cda9e80ddac429"
+  },
+  "split_counts": {
+    "train": {
+      "checking_savings": 250,
+      "credit_card": 250,
+      "mortgage": 250,
+      "debt_collection": 250,
+      "student_loan": 250
+    },
+    "validation": {
+      "checking_savings": 75,
+      "credit_card": 75,
+      "mortgage": 75,
+      "debt_collection": 75,
+      "student_loan": 75
+    },
+    "test": {
+      "checking_savings": 75,
+      "credit_card": 75,
+      "mortgage": 75,
+      "debt_collection": 75,
+      "student_loan": 75
+    }
+  },
+  "raw_sample_size": 2000,
+  "retained_sample_size": 2000,
+  "excluded_effective_input_duplicates": 0,
+  "finished_utc": "2026-12-06T19:00:07.426998+00:00",
+  "selection_sha256": "324ce3312ddbd169f0c738e6c9b1058d5b303936cea56919e6a12edb26260791"
+}

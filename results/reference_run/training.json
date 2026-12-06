@@ -1,0 +1,23 @@
+[
+  {
+    "method": "tfidf_logistic",
+    "seconds": 0.6174741869981517,
+    "training_examples": 1250,
+    "feature_dimensions": 20000,
+    "fitted_on_target_labels": true
+  },
+  {
+    "method": "embedding_logistic",
+    "seconds": 89.79699712000001,
+    "training_examples": 1250,
+    "feature_dimensions": 384,
+    "fitted_on_target_labels": true
+  },
+  {
+    "method": "flan_zero_shot",
+    "seconds": 0.0,
+    "training_examples": 0,
+    "feature_dimensions": null,
+    "fitted_on_target_labels": false
+  }
+]

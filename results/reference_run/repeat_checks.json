@@ -1,0 +1,38 @@
+[
+  {
+    "method": "flan_zero_shot",
+    "repeat": 1,
+    "label_differences": 0,
+    "max_score_difference": 0.0
+  },
+  {
+    "method": "embedding_logistic",
+    "repeat": 1,
+    "label_differences": 0,
+    "max_score_difference": 0.0
+  },
+  {
+    "method": "tfidf_logistic",
+    "repeat": 1,
+    "label_differences": 0,
+    "max_score_difference": 0.0
+  },
+  {
+    "method": "embedding_logistic",
+    "repeat": 2,
+    "label_differences": 0,
+    "max_score_difference": 0.0
+  },
+  {
+    "method": "flan_zero_shot",
+    "repeat": 2,
+    "label_differences": 0,
+    "max_score_difference": 0.0
+  },
+  {
+    "method": "tfidf_logistic",
+    "repeat": 2,
+    "label_differences": 0,
+    "max_score_difference": 0.0
+  }
+]
