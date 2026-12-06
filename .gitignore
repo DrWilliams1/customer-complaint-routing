@@ -1,0 +1,14 @@
+.cache/
+runs/
+private/
+models/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.safetensors
+*.joblib
+*.pkl
+*.zip
+.DS_Store
+Thumbs.db
