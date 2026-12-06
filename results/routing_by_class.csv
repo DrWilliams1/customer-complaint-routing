@@ -1,0 +1,16 @@
+method,label,n,accepted,reviewed,coverage,automatic_errors,automatic_error_rate
+embedding_logistic,checking_savings,75,70,5,0.9333333333333333,11,0.15714285714285714
+embedding_logistic,credit_card,75,73,2,0.9733333333333334,16,0.2191780821917808
+embedding_logistic,debt_collection,75,72,3,0.96,4,0.05555555555555555
+embedding_logistic,mortgage,75,73,2,0.9733333333333334,5,0.0684931506849315
+embedding_logistic,student_loan,75,75,0,1.0,6,0.08
+flan_zero_shot,checking_savings,75,0,75,0.0,0,
+flan_zero_shot,credit_card,75,0,75,0.0,0,
+flan_zero_shot,debt_collection,75,0,75,0.0,0,
+flan_zero_shot,mortgage,75,0,75,0.0,0,
+flan_zero_shot,student_loan,75,0,75,0.0,0,
+tfidf_logistic,checking_savings,75,72,3,0.96,11,0.1527777777777778
+tfidf_logistic,credit_card,75,72,3,0.96,16,0.2222222222222222
+tfidf_logistic,debt_collection,75,74,1,0.9866666666666667,7,0.0945945945945946
+tfidf_logistic,mortgage,75,73,2,0.9733333333333334,3,0.0410958904109589
+tfidf_logistic,student_loan,75,72,3,0.96,9,0.125
